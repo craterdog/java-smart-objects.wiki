@@ -15,8 +15,21 @@ methods:
 Annotations that are part of this project make it possible for developers to annotate
 sensitive attributes like passwords or SS numbers so that when the `toString()` method
 is called it will _mask_ out the values stored in those sensitive attributes. This ensures
-that log files containing the smart objects don't expose the sensitive attributes. The following
-shows an example log file entry containing sensitive information:
+that log files containing the smart objects don't expose the sensitive attributes. The
+following example class shows how to annotate a sensitive attribute:
+```java
+public class ExampleSmartObject extends SmartObject {
+
+    public String foo;
+    @Sensitive(type = "credit card", mask = Sensitive.MASK_CREDIT_CARD_NUMBER)
+    public String card;
+    public int bar;
+    public DateTime timestamp;
+
+}
+```
+
+And the following log file entry shows how an instance of the above class would be shown:
 ```
 [main] INFO craterdog.smart.SmartObjectTest - my object: {
   "foo" : "Foo",
