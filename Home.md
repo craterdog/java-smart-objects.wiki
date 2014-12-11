@@ -1,30 +1,36 @@
-# Java Smart Objects
-This project contains various Java components that can be used to define classes that automatically implement the following canonical methods from the java.lang.Object class:
+![Java Smart Objects](https://github.com/craterdog/java-smart-objects/blob/master/docs/images/einstein.jpg)
 
- * `toString()` (as JSON)
- * `equals(Object object)`
- * `compareTo(Object object)`
- * `hashCode()`
+## Java Smart Objects
+The `java.lang.Object` class defines a core set of methods that all classes should implement.
+Requiring each developer to implement these methods in each of their classes is tedious and
+error prone.  Often the implementation of one or more of those methods gets copied from class
+to class and if there is a bug in it, the bug is replicated as well. The goal of this project
+is to define a "smarter" object class that provides canonical versions of each of the following
+methods:
 
-## Table of Contents
- * [Release Notes](#release-notes)
- * [Censor](#censor)
- * [Sensitive](#sensitive)
- * [SmartObject](#smartobject)
- * [Example Code](#example-code)
+ * `String toString()` (formatted as a 'censored' JSON string)
+ * `boolean equals(Object object)`
+ * `int hashCode()`
 
-## Release Notes
- * [Release 3.0 (November 2014)](https://github.com/craterdog/java-smart-objects/wiki/Release-Notes#release-30-november-2014)
- * [earlier releases...](https://github.com/craterdog/java-smart-objects/wiki/Release-Notes)
+Annotations that are part of this project make it possible for developers to annotate
+sensitive attributes like passwords or SS numbers so that when the `toString()` method
+is called it will _mask_ out the values stored in those sensitive attributes. This ensures
+that log files containing the smart objects don't expose the sensitive attributes. The following
+shows an example log file entry containing sensitive information:
+```
+[main] INFO craterdog.smart.SmartObjectTest - my object: {
+  "foo" : "Foo",
+  "card" : "1234-XXXX-XXXX-3456",
+  "bar" : 5,
+  "timestamp" : "2014-04-11T04:01:14.139Z"
+}
+```
 
-## Censor
-TBD
+To begin using the _Crater Dog Technologies_™ Java Smart Objects, follow the links displayed in the sidebar to the right.
 
-## Sensitive
-TBD
+## Recognition
+*Crater Dog Technologies™* would like to recognize and thank the following
+companies for their contributions to the development and testing of various
+components within this project:
 
-## SmartObject
-TBD
-
-## Example Code
-TBD
+ * *Blackhawk Network* (http://blackhawknetwork.com)
