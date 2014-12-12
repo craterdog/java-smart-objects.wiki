@@ -15,10 +15,9 @@
    * [`UseToStringAsValueMixin`](https://github.com/craterdog/java-smart-objects/wiki/interfaces#usetostringasvaluemixin)
 
  * [Abstractions](https://github.com/craterdog/java-smart-objects/wiki/abstractions)
-   * [`SmartObject`](https://github.com/craterdog/java-smart-objects/wiki/abstractions#smartobject)
+   * [`SmartObject<S>`](https://github.com/craterdog/java-smart-objects/wiki/abstractions#smartobjects)
 
  * [Classes](https://github.com/craterdog/java-smart-objects/wiki/classes)
-   * [`Censor<E>`](https://github.com/craterdog/java-smart-objects/wiki/classes#censor)
-   * [`CensorshipModule<E>`](https://github.com/craterdog/java-smart-objects/wiki/classes#censorshipmodule)
-   * [`CensorshipSerializer<E>`](https://github.com/craterdog/java-smart-objects/wiki/classes#censorshipserializer)
-   * [`SmartObjectMapper<E>`](https://github.com/craterdog/java-smart-objects/wiki/classes#smartobjectmapper)
+   * [`Censor`](https://github.com/craterdog/java-smart-objects/wiki/classes#censor)
+   * [`CensorshipModule`](https://github.com/craterdog/java-smart-objects/wiki/classes#censorshipmodule-extends-simplemodule)
+   * [`SmartObjectMapper`](https://github.com/craterdog/java-smart-objects/wiki/classes#smartobjectmapper-extends-objectmapper)
