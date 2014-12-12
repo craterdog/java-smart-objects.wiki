@@ -8,7 +8,7 @@ This page provides simple coding examples showing how to use each of the smart o
 #### Censor
 Here is an example showing how to use the `Censor` class directly to mask a value:
 ```java
-    Censor censor = new Censor("*");  // use a star to mask the characters
+    Censor censor = new Censor('*');  // use a star to mask the characters
     String ssNumber = "123-45-6789";
     String mask = "^\\d{1}(\\d{2})-(\\d{2})-(\\d{2})\\d{2}$";
     String maskedNumber = censor.process(ssNumber, mask);
@@ -47,10 +47,10 @@ Here is some code that shows how to use the `Customer` smart object class define
 The resulting output string would look like this:
 ```
 The customer information is {
-    "name" : "Derk Norton",
-    "cardNumber" : "1234-XXXX-XXXX-3456",
-    "emailAddress" : "XXXXXXXXX@gmail.com",
-    "lastPurchase" : "2014-04-11T04:01:14.139Z"
+  "name" : "Derk Norton",
+  "cardNumber" : "1234-XXXX-XXXX-3456",
+  "emailAddress" : "XXXXXXXXX@gmail.com",
+  "lastPurchase" : "2014-12-12T22:32:00.602Z"
 }
 ```
 
@@ -58,9 +58,10 @@ The customer information is {
 The `SmartObjectMapper` class can be used to output any object as JSON as follows:
 ```java
     SmartObjectMapper mapper = new SmartObjectMapper();
-    HashMap<String, Date> map = new HashMap<>();
+    HashMap<String, Object> map = new HashMap<>();
     map.put("name", "Sheldon Cooper");
-    map.put("values", { "rock", "paper", "scissors", "lizard", "spock" });
+    String[] values = { "rock", "paper", "scissors", "lizard", "spock" };
+    map.put("values", values);
     String json = mapper.writeValueAsString(map);
     logger.info("The JSON string is {}", json);
 ```
@@ -68,14 +69,8 @@ The `SmartObjectMapper` class can be used to output any object as JSON as follow
 The resulting output string would look like this:
 ```
 The JSON string is {
-    "name" : "Sheldon Cooper",
-    "values" : [
-        "rock",
-        "paper",
-        "scissors",
-        "lizard",
-        "spock"
-    ]
+  "values" : [ "rock", "paper", "scissors", "lizard", "spock" ],
+  "name" : "Sheldon Cooper"
 }
 ```
 
@@ -90,9 +85,9 @@ The following code example shows how to use the `CensorshipModule` to create a `
 Again, the resulting output would be as follows:
 ```
 The JSON string is {
-    "name" : "Derk Norton",
-    "cardNumber" : "1234-XXXX-XXXX-3456",
-    "emailAddress" : "XXXXXXXXX@gmail.com",
-    "lastPurchase" : "2014-04-11T04:01:14.139Z"
+  "name" : "Derk Norton",
+  "cardNumber" : "1234-XXXX-XXXX-3456",
+  "emailAddress" : "XXXXXXXXX@gmail.com",
+  "lastPurchase" : "2014-12-12T22:32:00.602Z"
 }
 ```
