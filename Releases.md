@@ -1,3 +1,16 @@
+## Release 3.1 (December 2014)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.1%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-smart-objects/3.1/index.html)
+ * [Issue Tracking](https://github.com/craterdog/java-smart-objects/issues?q=milestone%3A%22December+2014%22)
+
+#### Summary of Changes
+The `SmartObject` class was extended to better support the canonical object methods:
+ * The class declaration was expanded to `SmartObject<S extends SmartObject<S>> implements Comparable<S>`.
+ * The new signature of the copy method is `S copy()`.
+ * An additional method `int compareTo(S object)` was added.
+
 ## Release 3.0 (November 2014)
 
 #### Quick Links
