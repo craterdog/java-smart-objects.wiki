@@ -19,7 +19,7 @@ Annotations that are part of this project make it possible for developers to ann
 sensitive attributes like passwords or SS numbers so that when the `toString()` method
 is called it will _mask_ out the values stored in those sensitive attributes. This ensures
 that log files containing the smart objects don't expose the sensitive attributes. The
-following example class shows how to annotate a sensitive attribute:
+following example class shows how to annotate sensitive attributes:
 ```java
     public class Customer extends SmartObject<Customer> {
         public String name;
@@ -31,9 +31,9 @@ following example class shows how to annotate a sensitive attribute:
     }
 ```
 
-And the following log file entry shows how an instance of the above class might be shown:
+And the following output shows how an instance of the above class might be displayed:
 ```
-[main] INFO - The customer information is {
+{
   "name" : "Derk Norton",
   "cardNumber" : "1234-XXXX-XXXX-3456",
   "emailAddress" : "XXXXXXXXX@gmail.com",
