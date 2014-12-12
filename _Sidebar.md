@@ -15,7 +15,7 @@
    * [`UseToStringAsValueMixin`](https://github.com/craterdog/java-smart-objects/wiki/interfaces#usetostringasvaluemixin)
 
  * [Abstractions](https://github.com/craterdog/java-smart-objects/wiki/abstractions)
-   * [`SmartObject<S>`](https://github.com/craterdog/java-smart-objects/wiki/abstractions#smartobjects)
+   * [`SmartObject<S>`](https://github.com/craterdog/java-smart-objects/wiki/abstractions#smartobjects-extends-smartobjects)
 
  * [Classes](https://github.com/craterdog/java-smart-objects/wiki/classes)
    * [`Censor`](https://github.com/craterdog/java-smart-objects/wiki/classes#censor)
