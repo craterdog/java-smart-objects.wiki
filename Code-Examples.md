@@ -1,22 +1,9 @@
 This page provides simple coding examples showing how to use each of the smart object classes:
- * [Sensitive](#sensitive)
  * [Censor](#censor)
+ * [Sensitive](#sensitive)
  * [SmartObject](#smartobject)
  * [SmartObjectMapper](#smartobjectmapper)
  * [CensorshipModule](#censorshipmodule)
-
-#### Sensitive
-Here is an example showing how to use the `@Sensitive` annotation to mark attributes as sensitive:
-```java
-public class Customer extends SmartObject {
-    public String name;
-    @Sensitive(type = "credit card", mask = Sensitive.MASK_CREDIT_CARD_NUMBER)
-    public String cardNumber;
-    @Sensitive(type = "email address", mask = Sensitive.MASK_EMAIL_ADDRESS)
-    public String emailAddress;
-    public DateTime lastPurchase;
-}
-```
 
 #### Censor
 Here is an example showing how to use the `Censor` class directly to mask a value:
@@ -33,8 +20,21 @@ The output would look like this:
 The masked SS number is 1**-**-**89
 ```
 
+#### Sensitive
+Here is an example showing how to use the `@Sensitive` annotation to mark attributes as sensitive:
+```java
+public class Customer extends SmartObject {
+    public String name;
+    @Sensitive(type = "credit card", mask = Sensitive.MASK_CREDIT_CARD_NUMBER)
+    public String cardNumber;
+    @Sensitive(type = "email address", mask = Sensitive.MASK_EMAIL_ADDRESS)
+    public String emailAddress;
+    public DateTime lastPurchase;
+}
+```
+
 #### SmartObject
-Here is some code that shows how to use the `Customer` smart object defined above:
+Here is some code that shows how to use the `Customer` smart object class defined above:
 ```java
     Customer customer = new Customer();
     customer.name = "Derk Norton";
