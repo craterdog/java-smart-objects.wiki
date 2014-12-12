@@ -21,24 +21,23 @@ is called it will _mask_ out the values stored in those sensitive attributes. Th
 that log files containing the smart objects don't expose the sensitive attributes. The
 following example class shows how to annotate a sensitive attribute:
 ```java
-public class ExampleSmartObject extends SmartObject {
-
-    public String foo;
-    @Sensitive(type = "credit card", mask = Sensitive.MASK_CREDIT_CARD_NUMBER)
-    public String card;
-    public int bar;
-    public DateTime timestamp;
-
-}
+    public class Customer extends SmartObject<Customer> {
+        public String name;
+        @Sensitive(type = "credit card", mask = Sensitive.MASK_CREDIT_CARD_NUMBER)
+        public String cardNumber;
+        @Sensitive(type = "email address", mask = Sensitive.MASK_EMAIL_ADDRESS)
+        public String emailAddress;
+        public DateTime lastPurchase;
+    }
 ```
 
-And the following log file entry shows how an instance of the above class would be shown:
+And the following log file entry shows how an instance of the above class might be shown:
 ```
-[main] INFO craterdog.smart.SmartObjectTest - my object: {
-  "foo" : "Foo",
-  "card" : "1234-XXXX-XXXX-3456",
-  "bar" : 5,
-  "timestamp" : "2014-04-11T04:01:14.139Z"
+[main] INFO - The customer information is {
+  "name" : "Derk Norton",
+  "cardNumber" : "1234-XXXX-XXXX-3456",
+  "emailAddress" : "XXXXXXXXX@gmail.com",
+  "lastPurchase" : "2014-12-12T22:32:00.602Z"
 }
 ```
 
