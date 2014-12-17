@@ -41,11 +41,11 @@ And the following output shows how an instance of the above class might be displ
 }
 ```
 
-To begin using the _Crater Dog Technologies_™ Java Smart Objects, follow the links displayed in the sidebar to the right.
+To begin using the _Crater Dog Technologies™_ Java Smart Objects, follow the links displayed in the sidebar to the right.
 
-## Recognition
-*Crater Dog Technologies™* would like to recognize and thank the following
+### Recognition
+_Crater Dog Technologies™_ would like to recognize and thank the following
 companies for their contributions to the development and testing of various
 components within this project:
 
- * *Blackhawk Network* (http://blackhawknetwork.com)
+ * _Blackhawk Network_ (http://blackhawknetwork.com)
