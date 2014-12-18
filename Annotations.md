@@ -1,6 +1,6 @@
 The following annotation definitions are used in the implementation of smart objects.
 
-#### `Sensitive`
+### `Sensitive`
 This annotation tells the `CensorshipSerializer` class when an attribute should be masked during serialization. It defines the following annotation attributes:
  * `String type` - an optional attribute that can be used to determine how a sensitive attribute should be encrypted
  * `String mask` - the regular expression describing how to mask this type of sensitive attribute
