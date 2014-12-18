@@ -1,4 +1,4 @@
-## Release 3.1 (December 2014)
+### Release 3.1 (December 2014)
 
 #### Quick Links
  * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.1%7Cjar)
@@ -11,7 +11,7 @@ The `SmartObject` class was extended to better support the canonical object meth
  * The new signature of the copy method is `S copy()`.
  * An additional method `int compareTo(S object)` was added.
 
-## Release 3.0 (November 2014)
+### Release 3.0 (November 2014)
 
 #### Quick Links
  * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.0%7Cjar)
