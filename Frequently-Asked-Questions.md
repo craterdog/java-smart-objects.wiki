@@ -1,2 +1,2 @@
-#### Do I have to use one of the predefined masks in the `@Sensitive` annotation or can I create my own?
+### Do I have to use one of the predefined masks in the `@Sensitive` annotation or can I create my own?
 The predefined masks are there for convenience. You can define any regex type mask you want for your specific attribute type. Just make sure that the part of the expression you want masked is enclosed in parentheses. For example, if you want to mask the last digit of the year you were born you could use something like this: `"^\\d{3}(\\d{1})$"`.
