@@ -5,7 +5,7 @@ This page provides simple coding examples showing how to use each of the smart o
  * [SmartObjectMapper](#smartobjectmapper)
  * [CensorshipModule](#censorshipmodule)
 
-#### Censor
+### Censor
 Here is an example showing how to use the `Censor` class directly to mask a value:
 ```java
     Censor censor = new Censor('*');  // use a star to mask the characters
@@ -20,7 +20,7 @@ The output would look like this:
 The masked SS number is 1**-**-**89
 ```
 
-#### Sensitive
+### Sensitive
 Here is an example showing how to use the `@Sensitive` annotation to mark attributes as sensitive:
 ```java
 public class Customer extends SmartObject {
@@ -33,7 +33,7 @@ public class Customer extends SmartObject {
 }
 ```
 
-#### SmartObject
+### SmartObject
 Here is some code that shows how to use the `Customer` smart object class defined above:
 ```java
     Customer customer = new Customer();
@@ -54,7 +54,7 @@ The customer information is {
 }
 ```
 
-#### SmartObjectMapper
+### SmartObjectMapper
 The `SmartObjectMapper` class can be used to output any object as JSON as follows:
 ```java
     SmartObjectMapper mapper = new SmartObjectMapper();
@@ -74,7 +74,7 @@ The JSON string is {
 }
 ```
 
-#### CensorshipModule
+### CensorshipModule
 The following code example shows how to use the `CensorshipModule` to create a `SmartObjectMapper` that performs masking on all sensitive attributes:
 ```java
     SmartObjectMapper mapper = new SmartObjectMapper(new CensorshipModule());
