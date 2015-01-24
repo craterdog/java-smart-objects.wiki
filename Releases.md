@@ -1,3 +1,13 @@
+### Release 3.2 (January 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.2%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-smart-objects/3.2/index.html)
+ * [Issue Tracking](https://github.com/craterdog/java-smart-objects/issues?q=milestone%3A%22January+2015%22)
+
+#### Summary of Changes
+This release was primarily done to have the `pom.xml` reference the latest version (3.9) of the parent POMs which update the dependencies on all modules to the latest or nearly latest versions. This includes the latest version of Jackson and JSON formatting support.
+
 ### Release 3.1 (December 2014)
 
 #### Quick Links
