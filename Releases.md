@@ -1,3 +1,15 @@
+### Release 3.3 (February 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.3%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-smart-objects/3.3/index.html)
+ * [Issue Tracking](https://github.com/craterdog/java-smart-objects/issues?q=milestone%3A%22February+2015%22)
+
+#### Summary of Changes
+The following changes are part of this release:
+ * Added support by the `SmartObject` class of the `craterdog.core.Composite` interface so that smart objects can formatted as strings with a specified indentation on each line.
+ * Addressed a JSON formatting inconsistency where the indentations and new lines for lists were handled differently than for maps. Now both are handled the same way for a more consistent output from the `toString` methods.
+
 ### Release 3.2 (January 2015)
 
 #### Quick Links
