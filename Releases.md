@@ -1,3 +1,14 @@
+### Release 3.5 (March 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.5%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-smart-objects/3.5/index.html)
+ * [Issue Tracking](https://github.com/craterdog/java-smart-objects/issues?q=milestone%3A%22March+2015%22)
+
+#### Summary of Changes
+The following changes are part of this release:
+ * Addressed the bug in the SmartObject.copy() signature that restricted the result to be the direct subclass of SmartObject.
+
 ### Release 3.3 (February 2015)
 
 #### Quick Links
