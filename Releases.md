@@ -1,3 +1,15 @@
+### Release 3.6 (June 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.6%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-smart-objects/3.6/index.html)
+ * [Issue Tracking](https://github.com/craterdog/java-smart-objects/issues?q=milestone%3A%22June+2015%22)
+
+#### Summary of Changes
+The following changes are part of this release:
+ * Updated the dependency on the java-primitive-types project to the latest (3.5) version.
+ * Added a UseToIntegerAsValueMixin and UseDoubleAsValueMixIn classes to allow JSON mapping of those type attributes in custom classes.
+
 ### Release 3.5 (March 2015)
 
 #### Quick Links
