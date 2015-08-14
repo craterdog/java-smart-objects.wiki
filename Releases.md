@@ -1,3 +1,13 @@
+### Release 3.7 (August 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.7%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-smart-objects/3.7/index.html)
+
+#### Summary of Changes
+The following changes are part of this release:
+ * Updated the dependency on the java-primitive-types project to version 3.6.
+
 ### Release 3.6 (June 2015)
 
 #### Quick Links
