@@ -1,3 +1,14 @@
+### Release 3.9 (September 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.9%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-smart-objects/3.9/index.html)
+
+#### Summary of Changes
+The following changes are part of this release:
+ * Updated the dependencies on the java-primitive-types project to version 3.7.
+ * Fixed return type bug in UseToIntegerAsValueMixIn interface.
+
 ### Release 3.7 (August 2015)
 
 #### Quick Links
