@@ -13,6 +13,8 @@
 
  * [Interfaces](https://github.com/craterdog/java-smart-objects/wiki/interfaces)
    * [`UseToStringAsValueMixin`](https://github.com/craterdog/java-smart-objects/wiki/interfaces#usetostringasvaluemixin)
+   * [`UseToIntegerAsValueMixin`](https://github.com/craterdog/java-smart-objects/wiki/interfaces#usetointegerasvaluemixin)
+   * [`UseToDoubleAsValueMixin`](https://github.com/craterdog/java-smart-objects/wiki/interfaces#usetodoubleasvaluemixin)
 
  * [Abstractions](https://github.com/craterdog/java-smart-objects/wiki/abstractions)
    * [`SmartObject<S>`](https://github.com/craterdog/java-smart-objects/wiki/abstractions#smartobjects-extends-smartobjects)
