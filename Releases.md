@@ -1,3 +1,16 @@
+### Release 3.10 (November 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.10%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-smart-objects/3.10/index.html)
+
+#### Summary of Changes
+The following changes are part of this release:
+ * Updated parent pom dependencies to version 3.17.
+ * Added a `addSerializableClass()` method that takes a _serializable_ class and a _mixin_ class.
+ * Removed a debug statement containing sensitive information from the `Censor` class.
+ * Turned on `detectJavaApiLink` setting in the POM build configuration.
+
 ### Release 3.9 (September 2015)
 
 #### Quick Links
