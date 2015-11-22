@@ -22,4 +22,3 @@
  * [Classes](https://github.com/craterdog/java-smart-objects/wiki/classes)
    * [`Censor`](https://github.com/craterdog/java-smart-objects/wiki/classes#censor)
    * [`CensorshipModule`](https://github.com/craterdog/java-smart-objects/wiki/classes#censorshipmodule-extends-simplemodule)
-   * [`SmartObjectMapper`](https://github.com/craterdog/java-smart-objects/wiki/classes#smartobjectmapper-extends-objectmapper)
