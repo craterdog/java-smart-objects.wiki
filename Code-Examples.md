@@ -1,22 +1,6 @@
 This page provides simple coding examples showing how to use each of the smart object classes:
- * [Censor](#censor)
  * [Sensitive](#sensitive)
  * [SmartObject](#smartobject)
-
-### Censor
-Here is an example showing how to use the `Censor` class directly to mask a value:
-```java
-    Censor censor = new Censor('*');  // use a star to mask the characters
-    String ssNumber = "123-45-6789";
-    String mask = "^\\d{1}(\\d{2})-(\\d{2})-(\\d{2})\\d{2}$";
-    String maskedNumber = censor.process(ssNumber, mask);
-    logger.info("The masked SS number is {}", maskedNumber);
-```
-
-The output would look like this:
-```
-The masked SS number is 1**-**-**89
-```
 
 ### Sensitive
 Here is an example showing how to use the `@Sensitive` annotation to mark attributes as sensitive:
