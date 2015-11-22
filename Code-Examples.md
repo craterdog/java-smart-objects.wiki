@@ -2,8 +2,6 @@ This page provides simple coding examples showing how to use each of the smart o
  * [Censor](#censor)
  * [Sensitive](#sensitive)
  * [SmartObject](#smartobject)
- * [SmartObjectMapper](#smartobjectmapper)
- * [CensorshipModule](#censorshipmodule)
 
 ### Censor
 Here is an example showing how to use the `Censor` class directly to mask a value:
@@ -47,44 +45,6 @@ Here is some code that shows how to use the `Customer` smart object class define
 The resulting output string would look like this:
 ```
 The customer information is {
-  "name" : "Derk Norton",
-  "cardNumber" : "1234-XXXX-XXXX-3456",
-  "emailAddress" : "XXXXXXXXX@gmail.com",
-  "lastPurchase" : "2014-12-12T22:32:00.602Z"
-}
-```
-
-### SmartObjectMapper
-The `SmartObjectMapper` class can be used to output any object as JSON as follows:
-```java
-    SmartObjectMapper mapper = new SmartObjectMapper();
-    HashMap<String, Object> map = new HashMap<>();
-    map.put("name", "Sheldon Cooper");
-    String[] values = { "rock", "paper", "scissors", "lizard", "spock" };
-    map.put("values", values);
-    String json = mapper.writeValueAsString(map);
-    logger.info("The JSON string is {}", json);
-```
-
-The resulting output string would look like this:
-```
-The JSON string is {
-  "values" : [ "rock", "paper", "scissors", "lizard", "spock" ],
-  "name" : "Sheldon Cooper"
-}
-```
-
-### CensorshipModule
-The following code example shows how to use the `CensorshipModule` to create a `SmartObjectMapper` that performs masking on all sensitive attributes:
-```java
-    SmartObjectMapper mapper = new SmartObjectMapper(new CensorshipModule());
-    String json = mapper.writeValueAsString(customer);
-    logger.info("The JSON string is {}", json);
-```
-
-Again, the resulting output would be as follows:
-```
-The JSON string is {
   "name" : "Derk Norton",
   "cardNumber" : "1234-XXXX-XXXX-3456",
   "emailAddress" : "XXXXXXXXX@gmail.com",
