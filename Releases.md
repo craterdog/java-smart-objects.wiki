@@ -1,4 +1,4 @@
-### Release 3.11 (November 2015)
+### Release 3.12 (November 2015)
 
 #### Quick Links
  * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.11%7Cjar)
@@ -11,7 +11,8 @@ The following changes are part of this release:
  * Removed a debug statement containing sensitive information from the `Censor` class.
  * Added the following static functions to the SmartObject class to make it easier to serialize and
 deserialize any class as JSON:
-   * `<T extends Object> T fromString(Class<?> classType, String json) throws IOException`
+   * `<T extends Object> T fromString(Class<T> classType, String json) throws IOException`
+   * `<T extends Object> T fromString(TypeReference<T> classType, String json) throws IOException`
    * `String toString(Object object)`
  * Changed the `CensorshipSerializer` and `SmartObjectMapper` classes to be _package protected_ since they are helper classes and should not be used directly.
  * Turned on `detectJavaApiLink` setting in the POM build configuration.
