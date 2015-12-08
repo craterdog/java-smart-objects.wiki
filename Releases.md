@@ -1,8 +1,20 @@
+### Release 3.13 (December 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.12%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-smart-objects/3.12/index.html)
+
+#### Summary of Changes
+The following changes are part of this release:
+ * Added the following static functions to the SmartObject class to allow more control over the `SmartObjectMapper` features:
+   * `String toString(Object object, String indentation)`
+   * `ObjectMapper createMapper(Module... modules)`
+
 ### Release 3.12 (November 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.11%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-smart-objects/3.11/index.html)
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.12%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-smart-objects/3.12/index.html)
 
 #### Summary of Changes
 The following changes are part of this release:
