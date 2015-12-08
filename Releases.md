@@ -6,7 +6,7 @@
 
 #### Summary of Changes
 The following changes are part of this release:
- * Added the following static functions to the SmartObject class to allow more control over the `SmartObjectMapper` features:
+ * Added the following static functions to the `SmartObject` class to allow more control over the underlying `SmartObjectMapper` features:
    * `String toString(Object object, String indentation)`
    * `ObjectMapper createMapper(Module... modules)`
 
