@@ -1,8 +1,19 @@
+### Release 3.14 (August 2016)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.14%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-smart-objects/3.14/index.html)
+
+#### Summary of Changes
+The following changes are part of this release:
+ * Updated the dependencies to version 3.9 of the _java-primitive-types_ project.
+ * Changed the signature of the `copy()` method to reflect the refactored interface changes.
+
 ### Release 3.13 (December 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.12%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-smart-objects/3.12/index.html)
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.13%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-smart-objects/3.13/index.html)
 
 #### Summary of Changes
 The following changes are part of this release:
