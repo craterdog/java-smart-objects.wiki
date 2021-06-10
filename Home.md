@@ -48,4 +48,4 @@ _Crater Dog Technologies™_ would like to recognize and thank the following
 companies for their contributions to the development and testing of various
 components within this project:
 
- * _Blackhawk Network_ (http://blackhawknetwork.com)
+ * _Blackhawk Network_ (https://blackhawknetwork.com)

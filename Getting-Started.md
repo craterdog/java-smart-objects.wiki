@@ -15,7 +15,7 @@ click [here](https://github.com/craterdog/maven-parent-poms) to get started down
 
 ### Writing Some Code
 When you are ready to start writing code that takes advantage of the Crater Dog Technologies™ Java Smart Objects classes here are some additional resources that can help:
- * [Java Docs](http://craterdog.github.io/java-smart-objects/latest/index.html)
+ * [Java Docs](https://craterdog.github.io/java-smart-objects/latest/index.html)
  * [Code Examples](https://github.com/craterdog/java-smart-objects/wiki/code-examples)
  * [FAQs](https://github.com/craterdog/java-smart-objects/wiki/frequently-asked-questions)
 

@@ -1,8 +1,8 @@
 ### Release 3.14 (August 2016)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.14%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-smart-objects/3.14/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.14%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-smart-objects/3.14/index.html)
 
 #### Summary of Changes
 The following changes are part of this release:
@@ -12,8 +12,8 @@ The following changes are part of this release:
 ### Release 3.13 (December 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.13%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-smart-objects/3.13/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.13%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-smart-objects/3.13/index.html)
 
 #### Summary of Changes
 The following changes are part of this release:
@@ -24,8 +24,8 @@ The following changes are part of this release:
 ### Release 3.12 (November 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.12%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-smart-objects/3.12/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.12%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-smart-objects/3.12/index.html)
 
 #### Summary of Changes
 The following changes are part of this release:
@@ -43,8 +43,8 @@ deserialize any class as JSON:
 ### Release 3.9 (September 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.9%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-smart-objects/3.9/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.9%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-smart-objects/3.9/index.html)
 
 #### Summary of Changes
 The following changes are part of this release:
@@ -54,8 +54,8 @@ The following changes are part of this release:
 ### Release 3.7 (August 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.7%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-smart-objects/3.7/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.7%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-smart-objects/3.7/index.html)
 
 #### Summary of Changes
 The following changes are part of this release:
@@ -64,8 +64,8 @@ The following changes are part of this release:
 ### Release 3.6 (June 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.6%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-smart-objects/3.6/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.6%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-smart-objects/3.6/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-smart-objects/issues?q=milestone%3A%22June+2015%22)
 
 #### Summary of Changes
@@ -76,8 +76,8 @@ The following changes are part of this release:
 ### Release 3.5 (March 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.5%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-smart-objects/3.5/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.5%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-smart-objects/3.5/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-smart-objects/issues?q=milestone%3A%22March+2015%22)
 
 #### Summary of Changes
@@ -87,8 +87,8 @@ The following changes are part of this release:
 ### Release 3.3 (February 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.3%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-smart-objects/3.3/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.3%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-smart-objects/3.3/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-smart-objects/issues?q=milestone%3A%22February+2015%22)
 
 #### Summary of Changes
@@ -99,8 +99,8 @@ The following changes are part of this release:
 ### Release 3.2 (January 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.2%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-smart-objects/3.2/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.2%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-smart-objects/3.2/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-smart-objects/issues?q=milestone%3A%22January+2015%22)
 
 #### Summary of Changes
@@ -109,8 +109,8 @@ This release was primarily done to have the `pom.xml` reference the latest versi
 ### Release 3.1 (December 2014)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.1%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-smart-objects/3.1/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.1%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-smart-objects/3.1/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-smart-objects/issues?q=milestone%3A%22December+2014%22)
 
 #### Summary of Changes
@@ -122,8 +122,8 @@ The `SmartObject` class was extended to better support the canonical object meth
 ### Release 3.0 (November 2014)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.0%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-smart-objects/3.0/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-smart-objects%7C3.0%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-smart-objects/3.0/index.html)
 
 #### Summary of Changes
 This is the first stable release of the `java-smart-objects` project.

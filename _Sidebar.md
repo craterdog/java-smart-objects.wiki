@@ -2,7 +2,7 @@
 
  * [Getting Started](https://github.com/craterdog/java-smart-objects/wiki/getting-started)
    * [Maven Dependencies](https://github.com/craterdog/java-smart-objects/wiki/getting-started#maven-dependencies)
-   * [Java Docs](http://craterdog.github.io/java-smart-objects/latest/index.html)
+   * [Java Docs](https://craterdog.github.io/java-smart-objects/latest/index.html)
    * [Code Examples](https://github.com/craterdog/java-smart-objects/wiki/code-examples)
    * [FAQs](https://github.com/craterdog/java-smart-objects/wiki/frequently-asked-questions)
    * [Release Notes](https://github.com/craterdog/java-smart-objects/wiki/releases)
